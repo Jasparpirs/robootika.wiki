@@ -21,10 +21,42 @@ servo mootor võimaldab liikumist mida saab kontrollida
 
 
 
-
-
-
-
 See on takisti mida saab muuta
+
+
+5.tilt switch  
+![pilt](https://github.com/user-attachments/assets/a1e21721-0c78-42bc-9efc-e7fe88a26a70)
+ <img src="https://github.com/user-attachments/assets/ca1a4654-9027-4d08-a4e5-8396687dab34" alt="unnamed" width="200" />
+
+Tilt switch on see et kui on kaldumus siis hakkab mingi asi tööle
+
+
+6.Arduino ja breadboard 
+![pilt](https://github.com/user-attachments/assets/42f8f547-89c0-4051-9100-e9a1d2a7e079)
+<img src="https://github.com/user-attachments/assets/86fab4b0-caa2-462e-9464-79f8cb0f33b0" alt="unnamed" width="200" />
+
+Arduino on minikontroller mida saab koodida 
+ja breadboard on lihtsalt koht kus saab juhtmeid ühendada
+
+
+7.Klemmliist ja patarei ühendus
+<img src="https://github.com/user-attachments/assets/6b9e9103-ae67-4dae-b3d9-d6d5c4bbd421" alt="unnamed" width="200" />
+
+Klemmliistu kasutatakse jootmiseks saab asju sinna külge joota ja Patarei ühendus on selle jaoks et saab ühendada patareisi
+
+8. dc Mootor  
+![pilt](https://github.com/user-attachments/assets/914c76f2-0259-406c-b160-c9b5a419cc25)
+<img src="https://github.com/user-attachments/assets/4f24528f-caf1-4d8f-96d9-3d79d52310bc" alt="unnamed" width="200" />
+
+See on mootor mille kiirust saame muuta ja ongi mikromootori nimega
+
+
+9.Kondensaatorid 
+![pilt](https://github.com/user-attachments/assets/8aa3f0e0-1e0a-4084-a4f2-60b10f44a4e2)
+<img src="https://github.com/user-attachments/assets/e945a74f-c7f7-47e8-becb-ed275c7b8f28" alt="unnamed" width="200" />
+
+kondensaatorid hoiivad endas voolu lühikest aega
+
+10.
 
 
