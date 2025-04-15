@@ -17,6 +17,14 @@ servo mootor võimaldab liikumist mida saab kontrollida
 
 
 
-4.
+4.Potensiomeeter  ![pilt](https://github.com/user-attachments/assets/f15ede02-eecb-4cac-8a53-b519fc4cc301) <img src="https://github.com/user-attachments/assets/c9118fdb-310b-4685-9bac-4dd9e6bdb358" alt="unnamed" width="200" />
+
+
+
+
+
+
+
+See on takisti mida saab muuta
 
 
