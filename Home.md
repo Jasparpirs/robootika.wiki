@@ -57,6 +57,17 @@ See on mootor mille kiirust saame muuta ja ongi mikromootori nimega
 
 kondensaatorid hoiivad endas voolu lühikest aega
 
-10.
+10.juhtmed
+<img src="https://github.com/user-attachments/assets/5847a82c-5299-487b-a181-752bc14c93db" alt="unnamed" width="200" />
+nendega saab asju ühendada
+
+11.LCD  
+kuvab ekraani
+<img src="https://github.com/user-attachments/assets/b5ccc15d-b8b6-4d06-b4f7-8465dbfa18c7" alt="unnamed" width="200" />
+![pilt](https://github.com/user-attachments/assets/7cea6c3b-9c02-4c66-945b-cc3c763f43e1)
+
+12.
+
+
 
 
