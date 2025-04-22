@@ -18,9 +18,6 @@ servo mootor võimaldab liikumist mida saab kontrollida
 
 
 4.Potensiomeeter  ![pilt](https://github.com/user-attachments/assets/f15ede02-eecb-4cac-8a53-b519fc4cc301) <img src="https://github.com/user-attachments/assets/c9118fdb-310b-4685-9bac-4dd9e6bdb358" alt="unnamed" width="200" />
-
-
-
 See on takisti mida saab muuta
 
 
@@ -31,7 +28,7 @@ See on takisti mida saab muuta
 Tilt switch on see et kui on kaldumus siis hakkab mingi asi tööle
 
 
-6.Arduino ja breadboard 
+6.Arduino ja arendusplaat
 ![pilt](https://github.com/user-attachments/assets/42f8f547-89c0-4051-9100-e9a1d2a7e079)
 <img src="https://github.com/user-attachments/assets/86fab4b0-caa2-462e-9464-79f8cb0f33b0" alt="unnamed" width="200" />
 
@@ -66,7 +63,26 @@ kuvab ekraani
 <img src="https://github.com/user-attachments/assets/b5ccc15d-b8b6-4d06-b4f7-8465dbfa18c7" alt="unnamed" width="200" />
 ![pilt](https://github.com/user-attachments/assets/7cea6c3b-9c02-4c66-945b-cc3c763f43e1)
 
-12.
+12.Lülitid
+saab asju sisse ja välja lülitada
+![pilt](https://github.com/user-attachments/assets/ac4506bb-3aed-43e5-b639-9bb5b43f5de2)
+<img src="https://github.com/user-attachments/assets/69bb0c71-49d9-4301-b739-d7da49a8d390" alt="unnamed" width="200" />
+
+13. h sild
+Muudab poolaarsust mootoril
+![pilt](https://github.com/user-attachments/assets/71a0afbc-5f4a-4bcd-90db-be90f45c188c)
+<img src="https://github.com/user-attachments/assets/cfdbaf85-bd7d-49c0-9a14-24541f6ee965" alt="unnamed" width="200" />
+
+14.Dioodid
+takistab et vool tagasi läheks
+![pilt](https://github.com/user-attachments/assets/887dc7ba-f100-4acf-947e-10f359c8a592)
+<img src="https://github.com/user-attachments/assets/4030ed84-bd82-4915-a752-3ce688b9f892" alt="unnamed" width="200" />
+
+15.phototakisiti 
+mida rohekm valgust see saab seda rohkem see takistab
+<img src="https://github.com/user-attachments/assets/d72de009-5fc6-49cc-b8ba-d883dd08fbb8" alt="unnamed" width="200" />
+![pilt](https://github.com/user-attachments/assets/e863b84e-6186-4b1a-a1a2-19d298bc0b28)
+
 
 
 
