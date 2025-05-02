@@ -1,35 +1,53 @@
 # E-õppenädal
 
-mina tegin siis 360 servomootori 
+Mina tegin siis 360 servomootori.
+https://www.tinkercad.com/things/6kpsQZbuvta-servo-360-mootor-kontroll-nuppude-abil/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits
 
-https://www.tinkercad.com/things/6kpsQZbuvta-servo-360-mootor-kontroll-nuppude-abil/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits
-
-Selle servo mootori sain ma googlest sest tavaline servo ei teinud 360 ara.(vahemalt mina ei saand teda seda tegema)
-Siin on link sellele servomootorile.
-https://www.tinkercad.com/embed/c1dMEikqegN?editbtn=1
-
-Siin on selle harjutuse code
+Siin on selle harjutuse kood
 
 `#include <Servo.h>
 Servo myservo;
-int cw=8;
-int ccw=4;
-void setup(){  
-  pinMode(cw,INPUT);
-  pinMode(ccw,INPUT);
-  myservo.attach(13); 
-}
-void loop(){
-  if(digitalRead(cw) == HIGH){
-    myservo.write(-360);
-  }
-  if(digitalRead(ccw) == HIGH){
-    myservo.write(360);
-  }else{
-    myservo.write(0);
-  }
-}`
 
-Code kirjutamiseks kasutasin mingit youtube videot kus 
-(asendasin 180 sest oli vaja oopis 360 et teeks)
+const int buttonPin = 8;
+int buttonState = 0;
+int lastButtonState = 0;
+
+// annab servole kiiruse
+int speed = 1500; 
+bool rotatingClockwise = true;
+
+void setup() {
+  Serial.begin(9600); 
+
+  // servo on ühendatud 9nda pin külge
+  myservo.attach(9); 
+  pinMode(buttonPin, INPUT);
+  myservo.writeMicroseconds(1500); 
+}
+
+void loop() {
+  buttonState = digitalRead(buttonPin);
+
+  // kontrollob kas nupp on vajutatud või ei ole ja saadab info serial monitori
+  if (buttonState == HIGH && lastButtonState == LOW) {
+    delay(50); 
+    rotatingClockwise = !rotatingClockwise; 
+    if (rotatingClockwise) {
+      Serial.println("Servo liigub paripaeva");
+      speed = 1600; 
+    } else {
+      Serial.println("Servo liigub vastupaeva");
+      speed = 1400; 
+    }
+  }
+  lastButtonState = buttonState;
+  myservo.writeMicroseconds(speed); 
+  delay(20);
+}
+`
+
+
+koodi kirjutamiseks kasutasin youtube videot ja ka arduino libaryt ja veel mingit lehte kohta arduino libarys mingit kohtta.
+https://projecthub.arduino.cc/Kub_Luk/using-serial-monitor-to-control-servo-motor-c55083
+https://docs.arduino.cc/libraries/servo/#Usage/Examples
 https://www.youtube.com/watch?v=Ngr4hej7Ed0
