@@ -5,7 +5,8 @@ https://www.tinkercad.com/things/6kpsQZbuvta-servo-360-mootor-kontroll-nuppude-a
 
 Siin on selle harjutuse kood
 
-`#include <Servo.h>
+```
+#include <Servo.h>
 Servo myservo;
 
 const int buttonPin = 8;
@@ -44,7 +45,7 @@ void loop() {
   myservo.writeMicroseconds(speed); 
   delay(20);
 }
-`
+```
 
 
 koodi kirjutamiseks kasutasin youtube videot ja ka arduino libaryt ja veel mingit lehte kohta arduino libarys mingit kohtta.
