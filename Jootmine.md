@@ -49,7 +49,7 @@
 <div style="margin-bottom: 20px;">
     <h3>IMG20250509090824</h3>
     <img src="https://github.com/user-attachments/assets/efcbadca-5f60-44fe-acaa-b0819014636f" alt="IMG20250509090824" width="300">
-    <p>Vedelik, et see tina voolaks paremini.</p>
+    <p>flux, et see tina voolaks paremini.</p>
 </div>
 
 <div style="margin-bottom: 20px;">
