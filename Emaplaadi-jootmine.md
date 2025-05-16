@@ -42,4 +42,4 @@
 <p style="text-align: center; margin-top: 20px;">
   <strong>Kogemata võtsin lahti itu kondensaatorit sest ei mäletand millised mul lahti olid võetud</strong>
   <br>
-p>
+
