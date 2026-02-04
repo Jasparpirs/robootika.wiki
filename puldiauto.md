@@ -1,4 +1,4 @@
-# Mina valisin autoks kodustvõetud chevy z71 4x4 puldi auto 
+# Kodustvõetud chevy z71 4x4 puldi auto 
 
 1. kruvisin lahti et saada ligipäes juhtemetele ja ajule 
 2. jootsin aju küljest juhtmed lahti
