@@ -2,37 +2,35 @@
 
 ## Projekti eesmärk
 
-Projekti eesmärk on ehitada kodust võetud Chevy Z71 4x4 puldiauto ümber Arduino-põhiseks robotiks, mida saab juhtida FlySky puldi ja vastuvõtjaga. Projekti käigus õpin elektroonikat, jootmist ning mootorite juhtimist.
+Projekti eesmärk oli ehitada kodust võetud Chevy Z71 4x4 puldiauto ümber Arduino-põhiseks robotiks, 
 
 ## Projekti ja roboti kirjeldus
 
-Projekt põhineb Chevy Z71 4x4 RC-autol, mille originaalne elektroonika eemaldati ja asendati Arduino juhtsüsteemiga. Auto liikumist juhivad mootorid läbi mootoridraiveri ning juhtimine toimub FlySky puldi ja FS-iA6 vastuvõtja abil.
+Projekt põhineb Chevy Z71 4x4 RC-autol, mille originaalne elektroonika eemaldasin ja asendasin Arduinoga. Auto mootorite liigutamiseks kasutasin  mootoridraiveri ning juhtimine toimus FlySky puldiga
 
-Alguses proovisin kasutada Bluetoothi, kuid hiljem vahetasin selle puldijuhtimise vastu, kuna see oli töökindlam ja mugavam.
+Alguses proovisin kasutada Bluetoothi, kuid ei saanud seda tööle
 
-Ehituse etapid
+## Ehituse sammud
 
-Kruvisin auto lahti, et saada ligipääs juhtmetele ja originaalajule
+Kruvisin auto lahti, et saada ligi juhtmetele ja autoajule
 
-Jootsin originaalse aju küljest juhtmed lahti
+Jootsin  aju küljest juhtmed lahti
 
-Testisin akuga, milline juhe mida teeb, ja märkisin ära aku ning pööramise juhtmed
+Testisin akuga, milline juhe mida teeb, ja märkisin ära sõitmise ning pööramise juhtmed
 
-Eemaldasin mittevajalikud osad
+võtsin mittevajalikud osad küljest ära
 
-Jätsin korpuse külge esi tuled ja Bluetoothi antenni juhtmed
+Paigaldasin Arduino ning hakkasin ühendama  komponente
 
-Paigaldasin Arduino ning hakkasin ühendama vajalikke komponente
-
-Asendasin Bluetoothi FlySky puldi ja FS-iA6 vastuvõtjaga
+Asendasin Bluetoothi FlySky puldi ja FS-iA6 vastuvõtjaga(see oli pärast)
 
 ## Kasutatud komponendid
 
 Arduino Uno
 
-Mootoridraiver (nt L298N)
+Mootoridraiver 
 
-Chevy Z71 4x4 RC-auto mootorid
+Chevy Z71 4x4 RC-auto alus ja mootorid
 
 FlySky pult
 
@@ -43,29 +41,21 @@ Aku
 Juhtmed
 
 
-
 ## Probleemid ja ebaõnnestumised
 
-Alguses oli raske aru saada, milline juhe mida teeb
+Bluetoothi ühendust oli raske saada
 
-Bluetooth-juhtimine ei olnud piisavalt töökindel
+Bluetoothi käskude vastuvõtmine
 
-Mootorite suunad tuli ümber ühendada
+Mootorite õigesti tööle saamine
 
-Juhtmete paigutus oli alguses segane
 
 ## Kokkuvõte
 
-Õppisin projekti käigus:
-
-Kuidas RC-auto lahti võtta ja ümber ehitada
+Õppisin kuidas RC-autot lahti võta ja asendada selle aju arduinoga
 
 Arduino kasutamist ja ühendamist
 
-Mootoridraiveri tööpõhimõtet
+Mootoridraiveri ühendamist
 
-Puldijuhtimise ja vastuvõtja ühendamist
-
-Probleemide lahendamist praktikas
-
-Projekti dokumenteerimist
+vastuvõtja ühendamist Flysky puldiga
